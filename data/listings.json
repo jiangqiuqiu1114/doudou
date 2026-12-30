@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-29T20:08:57.052782+00:00",
+  "generatedAt": "2026-12-30T06:48:45.474905+00:00",
   "sources": [
     {
       "platform": "房天下",
       "sourceUrl": "https://zu.fang.com/house-a012-b01182/",
-      "attemptedAt": "2026-12-29T20:08:39.021881+00:00",
-      "status": "error",
-      "count": 0,
-      "message": "第1页：HTTPSConnectionPool(host='zu.fang.com', port=443): Read timed out. (read timeout=10)"
+      "attemptedAt": "2026-12-30T06:48:34.083999+00:00",
+      "status": "ok",
+      "count": 180,
+      "message": "已获取公开列表；未核验实际可租状态"
     },
     {
       "platform": "我爱我家",
       "sourceUrl": "https://bj.5i5j.com/zufang/subway/ss331/",
-      "attemptedAt": "2026-12-29T20:08:39.022338+00:00",
-      "status": "partial",
-      "count": 29,
-      "message": "第2页：403 Client Error: Forbidden for url: https://bj.5i5j.com/zufang/subway/ss331/n2/"
+      "attemptedAt": "2026-12-30T06:48:34.084322+00:00",
+      "status": "ok",
+      "count": 80,
+      "message": "已获取公开列表；未核验实际可租状态"
     },
     {
       "platform": "贝壳",
       "sourceUrl": "https://bj.zu.ke.com/zufang/rs%E5%9B%9E%E9%BE%99%E8%A7%82/",
-      "attemptedAt": "2026-12-29T20:08:39.022803+00:00",
+      "attemptedAt": "2026-12-30T06:48:34.084658+00:00",
       "status": "error",
       "count": 0,
       "message": "第1页：没有可解析的独立详情链接；可能需要登录、验证或解析规则已失效"
@@ -59,8 +59,8 @@
       "priceText": "3000",
       "image": "https://cdnsfb.soufunimg.com/viewimage/jpg/jjyapp-ios/all/2026-07-03/c63fbd7f-e658-423b-ba08-28b38ee16aa8/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "8号线育知路地铁龙禧苑一区精装主卧独卫带",
@@ -98,8 +98,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "8号线育知路地铁龙禧苑一区精装次卧",
@@ -117,8 +117,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "西三旗育新地铁龙旗广场金隅智造东升科技园龙博苑三区主卧带阳台",
@@ -136,8 +136,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "13号线回龙观霍营地铁龙跃苑三区精装次卧",
@@ -155,8 +155,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-27T05:58:55.891130+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "回龙观文华路地铁龙跃苑一区精装主卧带阳台",
@@ -231,8 +231,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "8号线育知路地铁龙禧苑一区次卧",
@@ -250,8 +250,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "龙城花园W区 3室2厅 191.51平米",
@@ -269,8 +269,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "吉晟别墅3室2厅精装修",
@@ -305,8 +305,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "生命科学园地铁,有院儿下叠拼,随时看房入住,门口地铁站",
@@ -335,8 +335,8 @@
       "priceText": "22000",
       "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2025_11/14/M13/34/6569c235-023d-467c-993b-68e3ed475221/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "真实,2层大平层,精装修,拎包入住",
@@ -380,8 +380,8 @@
       "priceText": "15000",
       "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2026_2/1/M16/24/da0df148-7bd4-4569-b68c-43051fbeb3d2/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-28T06:55:50.640848+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "真实,一层带院儿,四居室三卫,集中暖气",
@@ -410,8 +410,8 @@
       "priceText": "25000",
       "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2026_2/1/M16/32/6816cadf-d793-4275-8625-80aa92615991/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "真实,大平层2层的,干净整洁,集中暖气",
@@ -427,8 +427,8 @@
       "tags": [
         "交通便利"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "生命科学园南 合生汇 一层带大园 可养宠物",
@@ -442,8 +442,8 @@
       "priceText": "14999",
       "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2025_11/17/M17/31/d88a73de-a83f-4eec-bcec-e140dd327789/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-27T05:58:55.891130+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "真实华远静林湾别墅,挑高大厅",
@@ -487,8 +487,8 @@
       "priceText": "14000",
       "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2025_11/16/M11/27/ec38fc17-21da-4671-b8f2-3e6366d2de76/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "龙泽 西二旗 昌发展 金域国际 蓝天嘉园 单间 面积大随时住",
@@ -557,8 +557,8 @@
       "priceText": "9000",
       "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2026_7/25/M12/36/d203944a-d11f-416b-aa2f-2082736237ed/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "生命科学园城铁 临G6和G7交通便利 大联排5居",
@@ -572,8 +572,8 @@
       "priceText": "15500",
       "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2025_11/17/M17/30/fc6f5552-ecda-4a0c-8747-99542e2e4f09/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "真真实实,有钥匙随时看,大联排别墅",
@@ -587,8 +587,8 @@
       "priceText": "14800",
       "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2025_11/17/M9/48/9841e48a-620a-48ff-bfa0-9e98a4a3f960/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-27T22:27:38.581792+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "昌平回龙观尚城大两居室 生命科学园租房靠地铁看房随时",
@@ -644,8 +644,8 @@
         "独门独卫",
         "全装全配"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "实拍 昌平回龙观尚城两居室 朱辛庄地铁站看房随时",
@@ -663,8 +663,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "龙城花园W区 3室1厅 191.51平米南北",
@@ -755,8 +755,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "回龙观 业主直租三居 近地铁80米随时看房拎包入住",
@@ -794,8 +794,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-27T22:27:38.581792+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "0押月付。公积金直付。回龙观。龙跃苑四区。地铁13号线",
@@ -911,8 +911,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-27T05:58:55.891130+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "8号线育知路地铁积水潭医院回龙观三合庄北街5号院主卧独卫",
@@ -930,8 +930,8 @@
         "独门独卫",
         "采光好"
       ],
-      "fetchedAt": "2026-12-27T22:27:38.581792+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "回龙观丨尚城花园D户型两居两卫!朱辛庄生命科学园!看房随时!",
@@ -964,8 +964,8 @@
       "priceText": "11000",
       "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2025_11/14/M14/38/9c918e55-5b60-4eba-8f2b-e43e96a53c24/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "整租实拍 生命科学园高端公寓 民水民电押一付一 不收中介",
@@ -1069,8 +1069,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-28T06:55:50.640848+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "西二旗 龙泽 蓝天嘉园 单间 挨着 金域国际 面积大 向阳",
@@ -1118,7 +1118,7 @@
       "priceText": "5350 元/月",
       "image": "https://hwxypic.5i5j.com/images/20220312/191f2df79045488a9673acb71b30a23e.jpg",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -1208,8 +1208,8 @@
       "priceText": "5320 元/月",
       "image": "https://3dvr-cdn.5i5j.com/outputfiles/ed2286cbc4cf3a2aabe8c3a2beda2b3a_30671/wateracturalSurvey/1738900642813.jpg?x-image-process=image/watermark,image_aHVhd2VpLXZyL2NvbW1vbi94eV93YXRlcl9tYXJrZXIucG5n,g_center",
       "tags": [],
-      "fetchedAt": "2026-12-26T13:26:08.725897+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "整租·回龙观·龙禧苑五区·2室",
@@ -1433,8 +1433,8 @@
       "priceText": "5650 元/月",
       "image": "https://3dvr-cdn.5i5j.com/phone_outputfiles/phone_7914a4f6a8465ca7bf3459eb9cf0d673_10240663/wateracturalSurvey/1786239247492.jpg?time=1786239772",
       "tags": [],
-      "fetchedAt": "2026-12-26T13:26:08.725897+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "整租·回龙观·新龙城一期三期·2室",
@@ -1493,8 +1493,8 @@
       "priceText": "16000",
       "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2026_7/25/M12/18/0124de32-957a-4d1a-a2da-48ce24ad3ea5/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-27T22:27:38.581792+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "金域国际昌发展 蓝天嘉园 主卧独卫 带阳台 面积大 环境好",
@@ -1542,8 +1542,8 @@
       "priceText": "13000",
       "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2026_4/13/M17/45/c1e29548-2a33-4d11-b4bf-015c652ee6d0/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "真实,大联排别墅,四居室三卫,购物方便",
@@ -1557,8 +1557,8 @@
       "priceText": "16000",
       "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2025_11/14/M13/16/9f9bce00-4fb4-463d-8e87-1df5a4ba6553/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-28T06:55:50.640848+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "真实,紧邻地铁五,边户别墅,地上三层地下一层",
@@ -1572,8 +1572,8 @@
       "priceText": "18000",
       "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2025_11/14/M15/2/87f0ec35-f370-41b4-bf25-deee868df852/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "领秀慧谷A区纯南一居 民水民电燃 生命科学园地铁 可谈",
@@ -1591,8 +1591,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "朱辛庄地铁站附近临地铁尚城 精装修 通风好",
@@ -1610,8 +1610,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "朱辛庄两居!4千5就租上下116平!5米5层高带燃气!随时看",
@@ -1629,8 +1629,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "龙城一层,集中暖气,四居室三卫",
@@ -1683,8 +1683,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "急急,欧式精装修,独栋别墅,大院儿,",
@@ -1698,8 +1698,8 @@
       "priceText": "23000",
       "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2026_9/11/M16/16/f0b99314-4f7c-4d57-ad84-92c612c85dc5/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-27T22:27:38.581792+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "昌平朱辛庄 生命科学园 尚城 两居室配套成熟靠地铁看房随时",
@@ -1717,8 +1717,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "8号线平西府回龙观东大街龙锦苑一区精装次卧",
@@ -1774,8 +1774,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "昌平回龙观建发城建·文源府100平方米 3室2厅2卫",
@@ -1793,8 +1793,8 @@
         "南北通透",
         "首次出租"
       ],
-      "fetchedAt": "2026-12-28T06:55:50.640848+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "真实,边户大联排,大院儿。地上两层地下一层",
@@ -1885,8 +1885,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-27T22:27:38.581792+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "平西府 回龙观东大街 霍营 华文学院 科信大楼 马连店家园",
@@ -1923,8 +1923,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-27T22:27:38.581792+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "8号18号线回龙观东大街地铁站和谐家园二区精装次卧",
@@ -1942,8 +1942,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-28T06:55:50.640848+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "整租西二旗未来科学城福音交通便利商圈繁华",
@@ -1960,8 +1960,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "8号线平西府地铁田园风光雅苑东区主卧独卫",
@@ -1979,8 +1979,8 @@
         "独门独卫",
         "采光好"
       ],
-      "fetchedAt": "2026-12-27T05:58:55.891130+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "真实,龙城花园高端会所豪华精装修,全齐",
@@ -2009,8 +2009,8 @@
       "priceText": "15500",
       "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2025_11/17/M17/30/66dc415a-9ac8-4586-aa8c-3eab1c7760e5/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "昌平朱辛庄生命科学园之间 尚城复式两居 通勤西二旗业主急租",
@@ -2138,8 +2138,8 @@
       "priceText": "11000",
       "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2025_11/14/M13/26/6da6911d-07e4-4650-a5f6-55499431bc80/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "整租|回龙观龙跃苑低层三居 南北通透 免押月付 随时可看",
@@ -2197,8 +2197,8 @@
         "独立卫生间",
         "电梯"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "昌平回龙观龙跃苑东四区97.11平米合租主卧 2室1厅0卫",
@@ -2309,8 +2309,8 @@
       "priceText": "5800",
       "image": "https://yzwthouse.soufunimg.com/viewimage/fangapp-android/2026_7/2/M11/17/49e6666a-bb11-4170-8a20-0c597be1ac13/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "整租回龙观龙锦苑二区2室1厅",
@@ -2344,8 +2344,8 @@
       "priceText": "5500",
       "image": "https://yzwthouse.soufunimg.com/viewimage/fangapp-ios/2025_12/17/M15/58/694e6cff-42fb-424d-846c-a19bc7c87e6c/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-28T06:55:50.640848+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "8号线育知路地铁积水潭医院回龙观三合庄北街6号院全南两居",
@@ -2363,8 +2363,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "回龙观复式精装两居 业主急租 家具家电齐全拎包入住随时看房",
@@ -2416,8 +2416,8 @@
         "南北通透",
         "周边配套齐"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "8号线育新地铁龙旗广场东村家园朝南主卧带阳台",
@@ -2473,8 +2473,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "育新三旗百汇 黑马培训 东升科技园",
@@ -2492,8 +2492,8 @@
         "周边配套齐",
         "全装全配"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "昌平回龙观龙锦苑二区 3室2厅 135.54㎡ 5700元/",
@@ -2594,8 +2594,8 @@
       "priceText": "2500",
       "image": "https://yzwthouse.soufunimg.com/viewimage/fangapp-ios/2026_10/21/M21/47/0aae718e-61fe-451e-9f59-f55c8471276b/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-27T05:58:55.891130+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "北店嘉园 18号线双站 130平大户型三居两卫 精装全屋定制",
@@ -2669,8 +2669,8 @@
       "priceText": "5500",
       "image": "https://yzwthouse.soufunimg.com/viewimage/fangapp-ios/2026_9/26/M11/30/b0f13918-7255-45f2-9cfd-d0499b98d8d2/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "昌平回龙观东亚上北鑫座住宅 1室1厅 67.76㎡ 5500",
@@ -2723,8 +2723,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "西二旗 龙泽 金域国际 蓝天嘉园 主卧独卫 阳台面积大采光好",
@@ -2814,8 +2814,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-27T05:58:55.891130+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "小户型公寓出租 业主急租 近地铁100米 随时看房入住",
@@ -2868,13 +2868,12 @@
       "priceText": "6500",
       "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2026_10/17/M16/39/1b01d3f7-2541-4804-a1f5-ba1c64310df4/510x510.jpg?t=1",
       "tags": [
-        "距8号线朱辛庄站约1197米。",
         "可注册办公",
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-25T18:49:50.085239+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "8号18号线回龙观东大街地铁和谐家园二区精装主卧独卫",
@@ -3025,8 +3024,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "真实,一层带院儿,四居室三卫,集中暖气",
@@ -3040,8 +3039,8 @@
       "priceText": "12000",
       "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2025_11/14/M13/40/7ccd55a9-beb2-4717-ac1c-5b6982e38758/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "8号线昌平线朱辛庄地铁小米好未来万达万科TBD精装次卧",
@@ -3059,8 +3058,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "业主丨精品两居 家电家具齐全 包物业取暖民水民电有燃气",
@@ -3137,8 +3136,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "回龙观地铁口,龙腾苑六区精装修三居室6800",
@@ -3230,8 +3229,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "昌平线8号线朱辛庄地铁 小沙河华府两居整租 包物业取暖",
@@ -3249,8 +3248,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "实拍!回龙观整租龙跃苑一区小区中间位置4层超大3居安静便宜",
@@ -3288,8 +3287,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "回龙观 天龙苑 可靠房源 押一付一",
@@ -3344,8 +3343,8 @@
         "周边配套齐",
         "全装全配"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "回龙观东大街上坡家园创业单间",
@@ -3434,8 +3433,8 @@
       "priceText": "2150",
       "image": "https://yzwthouse.soufunimg.com/viewimage/fangapp-ios/2025_12/26/M20/57/7bc0b35c-274a-4944-b444-114fbeb869d6/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-28T06:55:50.640848+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "8号线朱辛庄 住宅两居 紧邻万达商场 业主直租 随时免费看房",
@@ -3525,8 +3524,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "13号线回龙观地铁新龙城朝西次卧",
@@ -3621,8 +3620,8 @@
         "交通便利",
         "采光好"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "813霍营站 南北通透 带衣帽间 三局两卫 龙跃苑东二区",
@@ -3656,8 +3655,8 @@
       "priceText": "12000",
       "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2026_7/25/M10/55/5523a2b9-cdac-4a68-9465-dd6cd5b26a4d/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "朱辛庄地铁小米好未来万达石头科技万科TBD精装主卧",
@@ -3694,8 +3693,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "昌平回龙观泰华龙旗广场 3室2厅 87.36㎡ 4600元/",
@@ -3713,8 +3712,8 @@
         "南北通透",
         "首次出租"
       ],
-      "fetchedAt": "2026-12-27T05:58:55.891130+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "0押月付回龙观南北通透精装两居室客厅有阳台配套齐全随时可以看",
@@ -3918,7 +3917,7 @@
       "priceText": "1650 元/月",
       "image": "https://hwxypic.5i5j.com/images/20260911/cc2dd1de668449bb9807e65f7673d9d2.jpg",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -4173,8 +4172,8 @@
       "priceText": "6000 元/月",
       "image": "https://3dvr-cdn.5i5j.com/phone_outputfiles/phone_5fa83d295626401c0bb714b6388b6d06_10311575/wateracturalSurvey/1787895596403.jpg?time=1787895764",
       "tags": [],
-      "fetchedAt": "2026-12-27T22:27:38.582181+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "整租·回龙观·东亚上北·1房间",
@@ -4248,8 +4247,8 @@
       "priceText": "18000",
       "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2025_11/14/M13/21/e9300f4d-5a79-4b7e-8ab0-5b481aa6cee2/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "真实,独栋别墅大花园,五居室三卫,随时入住",
@@ -4301,8 +4300,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "西三旗育新地铁龙旗广场金隅智造东升科技园精装次卧",
@@ -4339,8 +4338,8 @@
         "独门独卫",
         "采光好"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "回龙观 龙腾苑六区3室1厅 南北通透 临近回龙观站",
@@ -4374,8 +4373,8 @@
       "priceText": "25000",
       "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2025_11/14/M20/0/c89005c5-1f54-4ba8-98dd-25155b811a66/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "8号线平西府地铁小站公园田园风光雅苑东区次卧",
@@ -4450,8 +4449,8 @@
         "周边配套齐",
         "采光好"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "8号线平西府地铁回龙观东大街龙锦苑一区精装主卧独卫",
@@ -4488,8 +4487,8 @@
         "独立卫生间",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "实拍!回龙观整租龙跃苑一区小区中间位置4层超大3居安静便宜",
@@ -4606,8 +4605,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "泰华龙旗广场精装次卧 朝南高层 1600/月",
@@ -4642,8 +4641,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "回龙观龙腾苑五区 通风好 南北通透",
@@ -4677,8 +4676,8 @@
       "priceText": "6500",
       "image": "https://yzwthouse.soufunimg.com/viewimage/fangapp-ios/2026_10/1/M14/19/6de225e1-2190-4795-b8e6-d601a3c36f43/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "合租:次卧昌平回龙观七里渠家园 2室1厅 13㎡ 1750元",
@@ -4692,8 +4691,8 @@
       "priceText": "1750",
       "image": "https://yzwthouse.soufunimg.com/viewimage/fangapp-android/2026_4/18/M20/28/19c3b567-8d12-4f7a-b130-4580964c2058/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "0押月付 公积金支付 回龙观 霍营 西二旗 龙泽 精装开间",
@@ -4783,8 +4782,8 @@
       "tags": [
         "独立卫生间"
       ],
-      "fetchedAt": "2026-12-27T22:27:38.581792+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "合租:次卧昌平回龙观龙腾苑四区 3室2厅 120㎡ 2200",
@@ -4798,8 +4797,8 @@
       "priceText": "2200",
       "image": "https://yzwthouse.soufunimg.com/viewimage/fangapp-android/2026_4/16/M5/26/659a27c9-e58b-4e8b-a579-1a367caabfce/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "合租:次卧昌平回龙观龙跃苑三区 3室1厅 115㎡ 1700",
@@ -4832,8 +4831,8 @@
         "交通便利",
         "采光好"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "回龙观东大街 矩阵小区 两居四千 集中供暖",
@@ -4910,8 +4909,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-27T05:58:55.891130+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "真实,下叠拼一层带院儿,距离走路5",
@@ -4963,8 +4962,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "13号8号线霍营地铁国风美唐三期精装单人次卧",
@@ -5055,8 +5054,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "回龙观丨朱辛庄尚城Loft!精装修两居!随时可以看房",
@@ -5074,8 +5073,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-27T22:27:38.581792+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "13号线回龙观霍营地铁龙跃苑四区精装主卧带阳台",
@@ -5186,8 +5185,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "回龙观 主卧独卫带阳台 负一楼",
@@ -5244,8 +5243,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "昌平回龙观龙锦苑一区89.05平米南北通透 2室1厅1卫",
@@ -5372,8 +5371,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "西三旗育新地铁龙旗广场金隅智造东升科技园东村家园朝南主卧",
@@ -5410,8 +5409,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "0押月付 回龙观整租 出租 南北通透 不临街不把边",
@@ -5445,13 +5444,12 @@
       "priceText": "4800",
       "image": "https://yzwthouse.soufunimg.com/viewimage/jpg/miniapp/2025-10-27/yezhuhouse0-4d93675010f6yelw/510x510.jpg?t=1",
       "tags": [
-        "距8号线平西府站约941米。",
         "独立阳台",
         "独立卫生间",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-17T13:27:00.807513+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "生命科学园南 静林湾联排 有钥匙 随时看 精装修 S次出租",
@@ -5465,8 +5463,8 @@
       "priceText": "16000",
       "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2025_11/17/M9/48/63008094-f050-4790-bbc3-6030b195aaa2/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "地铁旁边的别墅,合生汇对面!一层带院儿",
@@ -5525,8 +5523,8 @@
       "priceText": "13000",
       "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2025_11/14/M14/44/9834b50b-bb61-432b-bdd8-ddf86fc748ec/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "回龙观 龙博苑二区 精装两居室 业主 看房随时",
@@ -5564,8 +5562,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "品质公寓智能安防|押一付一|无|班车接驳",
@@ -5579,8 +5577,8 @@
       "priceText": "3000",
       "image": "https://cdnsfb.soufunimg.com/viewimage/jpg/jjyapp-ios/all/2026-07-03/8fc85609-faf0-439b-ab32-26fc40804642/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "合租:主卧昌平回龙观龙城花园北二区 1室2厅 45㎡ 290",
@@ -5597,8 +5595,8 @@
         "独立卫生间",
         "首次出租"
       ],
-      "fetchedAt": "2026-12-28T06:55:50.640848+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "整租|13号线和8号线霍营站 美唐一期两居 有车位 包取暖",
@@ -5670,8 +5668,8 @@
       "priceText": "3500",
       "image": "https://yzwthouse.soufunimg.com/viewimage/fangapp-android/2026_3/3/M23/13/32ca2bf1-1268-4f92-a5ec-6b6f78172e94/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-27T22:27:38.581792+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "龙泽 回龙观 整租新龙城四期3室1厅 豪华装修 配套齐全",
@@ -5748,8 +5746,8 @@
         "独立卫生间",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "昌平朱辛庄地铁,尚城 家电齐全 精装修 3室1厅1卫靠地铁",
@@ -5767,8 +5765,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "8号线平西府地铁回龙观东大街龙锦苑一区精装主卧带阳台",
@@ -5844,8 +5842,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "8号线育知路地铁积水潭医院回龙观云趣园一区精装主卧独卫",
@@ -5863,8 +5861,8 @@
         "独门独卫",
         "采光好"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "昌平地铁口复两居 可住可办公 业主直租 免费随时看房",
@@ -6063,8 +6061,8 @@
         "独门独卫",
         "采光好"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "整租|13号线和8号线霍营站 美唐一期两居 有车位 包取暖",
@@ -6141,8 +6139,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "13号线回龙观霍营地铁龙跃苑四区精装主卧",
@@ -6160,8 +6158,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "朱辛庄地铁小米好未来万达广场小沙河华府精装主卧",
@@ -6397,8 +6395,8 @@
       "priceText": "2600",
       "image": "https://yzwthouse.soufunimg.com/viewimage/fangapp-android/2026_3/4/M15/13/373a7573-5e6b-4ab6-9a87-4b287bfe1c4e/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "新龙城 3室1卫1厅 85平精装修 1800元/月",
@@ -6492,8 +6490,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-28T06:55:50.640848+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "回龙观地铁新龙城小区精装三居次卧室出租",
@@ -6547,8 +6545,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "13号线回龙观霍营地铁龙跃苑三区精装主卧独卫",
@@ -6604,8 +6602,8 @@
         "独立卫生间",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-28T06:55:50.640848+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "0押月付 公积金支付 回龙观 霍营 西二旗 龙泽 精装开间",
@@ -6639,11 +6637,10 @@
       "priceText": "1500",
       "image": "https://yzwthouse.soufunimg.com/viewimage/fangapp-ios/2026_4/16/M20/51/f4948f14-a0fa-4ad2-a354-6d204f2d0be6/510x510.jpg?t=1",
       "tags": [
-        "距8号线回龙观东大街站约682米。",
         "首次出租"
       ],
-      "fetchedAt": "2026-12-25T18:49:50.085239+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "整租回龙观首开国风美唐二期3室1厅",
@@ -6849,7 +6846,7 @@
       "priceText": "4294 元/月",
       "image": "https://3dvr-cdn.5i5j.com/zhongqu_outputfiles/11873f20188f77d59739f728e36a585c_58762/wateracturalSurvey/1761458241765.jpg?x-image-process=image/watermark,image_aHVhd2VpLXZyL2NvbW1vbi94eV93YXRlcl9tYXJrZXIucG5n,g_center",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -7419,8 +7416,8 @@
         "独立卫生间",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "免押月付 回龙观整租 出租 南北通透 次顶层采光好视野好",
@@ -7497,8 +7494,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "回龙观 云趣园一区 2居室 近8号线育知路地铁 近积水潭医院",
@@ -7595,8 +7592,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "免押月付 回龙观整租 南北通透 顶层不临街 可公积金付款",
@@ -7832,8 +7829,8 @@
         "独立卫生间",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-27T22:27:38.581792+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "整租·龙泽·新龙城二期·2室",
@@ -8064,8 +8061,8 @@
       "tags": [
         "交通便利"
       ],
-      "fetchedAt": "2026-12-27T05:58:55.891130+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "龙跃苑东二区超大面积正规两居精装修近地铁18号线8号线",
@@ -8502,8 +8499,8 @@
         "独立卫生间",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-23T23:13:19.143126+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "回龙观龙腾苑五区 通风好 南北通透",
@@ -8945,13 +8942,12 @@
       "priceText": "6400",
       "image": "https://yzwthouse.soufunimg.com/viewimage/fangapp-android/2025_10/11/M13/35/85bcd20b-f4ae-404a-8309-b6c0891e880e/510x510.jpg?t=1",
       "tags": [
-        "距13号线龙泽站约533米。",
         "独立阳台",
         "独立卫生间",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-24T23:04:16.393501+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "0押月付。公积金直付。回龙观。龙跃苑四区。地铁13号线",
@@ -8985,7 +8981,7 @@
       "priceText": "4300 元/月",
       "image": "https://3dvr-cdn.5i5j.com/zhongqu_outputfiles/391e99b9b3b3fe19ffb246b47d5061e8_59225/wateracturalSurvey/1761795326448.jpg?x-image-process=image/watermark,image_aHVhd2VpLXZyL2NvbW1vbi94eV93YXRlcl9tYXJrZXIucG5n,g_center",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -9000,7 +8996,7 @@
       "priceText": "5300 元/月",
       "image": "https://3dvr-cdn.5i5j.com/zhongqu_outputfiles/5184cc440513c4c61ff2e8830cc4d4f1_10424860/wateracturalSurvey/location_07_1790239349172.jpg?time=1790239376",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -9239,11 +9235,9 @@
       "price": 7000.0,
       "priceText": "7000",
       "image": "https://yzwthouse.soufunimg.com/viewimage/fangapp-ios/2025_11/25/M19/13/ef927ce7-cbf4-48f1-bb0d-27672b3b3159/510x510.jpg?t=1",
-      "tags": [
-        "距13号线回龙观站约392米。"
-      ],
-      "fetchedAt": "2026-12-11T15:23:13.691489+00:00",
-      "stale": true
+      "tags": [],
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "昌平回龙观首开国风美唐 1室1厅 59㎡ 4800元/月",
@@ -9257,8 +9251,8 @@
       "priceText": "4800",
       "image": "https://yzwthouse.soufunimg.com/viewimage/fangapp-android/2025_11/20/M7/59/54a60f22-aef3-4b37-98e5-691a9e25b0e0/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-27T05:58:55.891130+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "0押金月付 平西府地铁 花园洋房大三居 落地窗 电梯房",
@@ -9822,8 +9816,8 @@
       "priceText": "2999",
       "image": "https://cdnsfb.soufunimg.com/viewimage/fangapp-android/2026_5/25/M15/52/f7932f6b-a21b-4fe8-9f55-06227833e054/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "尚城花园小区 复式三居两卫 5米5层高有燃气 生命科学园地铁",
@@ -9980,8 +9974,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "真实,上叠拼正规四居室三卫,集中暖气",
@@ -11389,8 +11383,8 @@
         "独立阳台",
         "独立卫生间"
       ],
-      "fetchedAt": "2026-12-28T06:55:50.640848+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "回龙观复式上下96平业主直租随时看房",
@@ -11441,8 +11435,8 @@
       "priceText": "6600",
       "image": "https://yzwthouse.soufunimg.com/viewimage/fangapp-android/2025_9/2/M21/11/e5911ec5-80a0-439a-b510-4cb274ef5707/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-27T05:58:55.891130+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "新龙城二期超大面积两居,近地铁13号线回龙观站",
@@ -11791,8 +11785,8 @@
       "priceText": "6200 元/月",
       "image": "https://3dvr-cdn.5i5j.com/phone_outputfiles/phone_50ba647a70c801d007ce34cb9e863368_10763841/wateracturalSurvey/1798251798573.jpg?time=1798252153",
       "tags": [],
-      "fetchedAt": "2026-12-29T07:23:11.992400+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "合租·回龙观·龙博苑二区·4室·房间A",
@@ -12236,8 +12230,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "回龙观流星花园三区精装两居,南北通透,交通便利,社区成熟",
@@ -12314,8 +12308,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "整租回龙观和谐家园一区3室2厅",
@@ -12353,8 +12347,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "整租|13号线和8号线霍营站 美唐一期两居 有车位 包取暖",
@@ -12644,8 +12638,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "回龙观复式三居两卫 业主直租 包物业取暖 近地铁近商场",
@@ -12872,8 +12866,8 @@
       "priceText": "14000",
       "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2026_3/9/M16/20/653a71dd-5266-4afd-b472-d9a0223b5f04/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-28T06:55:50.640848+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "回龙观和育新中间,近西三旗,三旗百汇,龙旗购物中心龙博苑二区",
@@ -13091,8 +13085,8 @@
         "独立卫生间",
         "电梯"
       ],
-      "fetchedAt": "2026-12-25T06:25:12.563575+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "整租|13号线和8号线霍营站 美唐一期两居 有车位 包取暖",
@@ -13401,8 +13395,8 @@
         "采光好",
         "全装全配"
       ],
-      "fetchedAt": "2026-12-27T22:27:38.581792+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "朱辛庄丨尚城新出E户型随时可以看房!8号线昌平线!两居!",
@@ -13998,8 +13992,8 @@
         "周边配套齐",
         "采光好"
       ],
-      "fetchedAt": "2026-12-27T22:27:38.581792+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "0押月付 回龙观整租 出租 南北通透 不临街不把边",
@@ -14151,10 +14145,10 @@
       "rentType": "整租",
       "price": 4987.0,
       "priceText": "4987 元/月",
-      "image": "https://hwxypic.5i5j.com/images/20260311/163599a7623047a1bb9250cbd5382268.jpg",
+      "image": "https://hwxypic.5i5j.com/images/20261206/21ff4ea1621f4ed2be55c7d3abd93cab.jpeg",
       "tags": [],
-      "fetchedAt": "2026-11-28T08:02:05.487932+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "合租·回龙观·龙腾苑四区·3室·房间B",
@@ -14183,7 +14177,7 @@
       "priceText": "7300 元/月",
       "image": "https://3dvr-cdn.5i5j.com/phone_outputfiles/phone_35d69da8a8474d2db7071a8f3864e434_10665062/wateracturalSurvey/1795767703063.jpg?time=1795768166",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -14913,8 +14907,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "集中供暖领秀大2居室出租南北通透,业主诚意出",
@@ -14932,8 +14926,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "尚城花园大两居 5米5层高有燃气 生命科学园地铁可谈",
@@ -15188,8 +15182,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "整租回龙观龙腾苑三区3室1厅",
@@ -15247,8 +15241,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-28T06:55:50.640848+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "整租·龙泽·新龙城五期·1室",
@@ -15681,8 +15675,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "朱辛庄住房丨双客厅丨大两居室丨有燃气可做饭丨双卫",
@@ -15700,8 +15694,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "公园悦府精装三居两卫,集中供暖,出租,距离地铁200米",
@@ -16301,8 +16295,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "13号18号线回龙观西大街地铁北店嘉园朝南主卧",
@@ -16320,8 +16314,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "新龙城二期两居室,南北通透近地铁13号线回龙观站",
@@ -16617,8 +16611,8 @@
       "tags": [
         "交通便利"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "整租回龙观龙腾苑六区3室2厅",
@@ -17150,8 +17144,8 @@
       "tags": [
         "交通便利"
       ],
-      "fetchedAt": "2026-12-27T22:27:38.581792+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "整租回龙观和谐家园一区3室2厅",
@@ -17903,8 +17897,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "龙锦苑东一区 南北三居二卫 6层 业主",
@@ -18013,8 +18007,8 @@
       "priceText": "4400",
       "image": "https://cdnsfb.soufunimg.com/viewimage/jpg/jjyapp-ios/all/2026-12-03/ec7329af-e45b-49be-9a40-2060c5b19e03/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "0押月付 回龙观整租 出租 南北通透 不临街不把边",
@@ -18338,8 +18332,8 @@
       "priceText": "15000",
       "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2025_11/17/M9/48/9ee060f9-b5e3-44f3-a771-23410ba115e0/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "龙锦苑二区 精装修 3室1厅1卫",
@@ -18737,8 +18731,8 @@
       "priceText": "1800 元/月",
       "image": "https://hwxypic.5i5j.com/images/20241203/e5797c96fce04b5198656e504982447e.jpg",
       "tags": [],
-      "fetchedAt": "2026-12-26T13:26:08.725897+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "整租·龙泽·龙华园东区·2室",
@@ -19605,8 +19599,8 @@
         "交通便利",
         "独门独卫"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "0押金月付 8号线平西府地铁站500米 马连店精装两居室",
@@ -19913,8 +19907,8 @@
       "priceText": "4700 元/月",
       "image": "https://3dvr-cdn.5i5j.com/zhongqu_outputfiles/d231ad28af2b6241d9d16c56efbdb88e_380981/wateracturalSurvey/floorPlan.jpg?time=1765709297",
       "tags": [],
-      "fetchedAt": "2026-12-27T22:27:38.582181+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "整租·回龙观·首开智慧社·1房间",
@@ -20003,8 +19997,8 @@
       "priceText": "6200 元/月",
       "image": "https://3dvr-cdn.5i5j.com/phone_outputfiles/phone_8f03bd01a71ca21422cc5a4c50869525_10638848/wateracturalSurvey/1795161486736.jpg?time=1795161819",
       "tags": [],
-      "fetchedAt": "2026-12-27T22:27:38.582181+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "整租·龙泽·龙华园东区·2室",
@@ -20078,8 +20072,8 @@
       "priceText": "6300 元/月",
       "image": "https://3dvr-cdn.5i5j.com/phone_outputfiles/phone_3165ced40043554f1cc08c21e83304b6_10142970/wateracturalSurvey/1784029297641.jpg?time=1784029402",
       "tags": [],
-      "fetchedAt": "2026-12-27T22:27:38.582181+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "整租·回龙观·龙腾苑四区·3室",
@@ -20168,8 +20162,8 @@
       "priceText": "1499 元/月",
       "image": "https://3dvr-cdn.5i5j.com/zhongqu_outputfiles/56441935fa4ac430e87092f114e6840f_51699/wateracturalSurvey/1755679059340.jpg?x-image-process=image/watermark,image_aHVhd2VpLXZyL2NvbW1vbi94eV93YXRlcl9tYXJrZXIucG5n,g_center",
       "tags": [],
-      "fetchedAt": "2026-12-25T18:49:50.086493+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "合租·回龙观·龙博苑二区·3室·房间A",
@@ -20455,8 +20449,8 @@
         "交通便利",
         "全装全配"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "整租·回龙观·新龙城一期三期·1室",
@@ -20470,8 +20464,8 @@
       "priceText": "4200 元/月",
       "image": "https://hwxypic.5i5j.com/images/20240301/80ad6bd6a7d94f75b0344f7e1008dc9d.jpg",
       "tags": [],
-      "fetchedAt": "2026-12-26T13:26:08.725897+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "合租·回龙观·龙博苑二区·3室·房间B",
@@ -20485,8 +20479,8 @@
       "priceText": "1520 元/月",
       "image": "https://hwxypic.5i5j.com/images/20261204/f8b65c1ebd6a4854953a3647a9557eff.jpg",
       "tags": [],
-      "fetchedAt": "2026-12-26T13:26:08.725897+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "整租·回龙观·新龙城一期三期·1室",
@@ -20500,7 +20494,7 @@
       "priceText": "3800 元/月",
       "image": "https://hwxypic.5i5j.com/images/20261226/4710543807fc410895f4b732600adce6.png",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -20530,7 +20524,7 @@
       "priceText": "4100 元/月",
       "image": "https://3dvr-cdn.5i5j.com/fupeng_outputfiles/792f4c17bf2ba5347572a637e6d99649_10698253/wateracturalSurvey/location_05_1796524229877.jpg?time=1796524261",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -20800,7 +20794,7 @@
       "priceText": "3600 元/月",
       "image": "https://3dvr-cdn.5i5j.com/outputfiles/a9244110b497502de8adb4ee1de0e034_7801/wateracturalSurvey/floorPlan.jpg?time=1699704892",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -20830,7 +20824,7 @@
       "priceText": "3650 元/月",
       "image": "https://3dvr-cdn.5i5j.com/outputfiles/9127d84f2a2bca8f46b1aaa8db05d5d1_174889/wateracturalSurvey/floorPlan.jpg?time=1737095955",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -20845,8 +20839,8 @@
       "priceText": "3100 元/月",
       "image": "https://3dvr-cdn.5i5j.com/zhongqu_outputfiles/7128c83cb0c135fd00ad2d69530d694e_374020/wateracturalSurvey/floorPlan.jpg?time=1764643862",
       "tags": [],
-      "fetchedAt": "2026-12-28T22:41:32.391205+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "整租·回龙观·新龙城一期三期·2室",
@@ -20905,7 +20899,7 @@
       "priceText": "4600 元/月",
       "image": "https://hwxypic.5i5j.com/images/20231008/a1b1101445344e779a2bc6a07f1e7899.jpg",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -21218,8 +21212,8 @@
       "tags": [
         "交通便利"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "回龙观东亚上北中楼层1房间",
@@ -21493,7 +21487,7 @@
       "image": "https://3dvr-cdn.5i5j.com/fupeng_outputfiles/da25818a502c50e26b6daab4a1fbeb6c_10717300/wateracturalSurvey/location_10_1796979545510.jpg?time=1796979872",
       "tags": [],
       "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
-      "stale": false
+      "stale": true
     },
     {
       "title": "合租·龙泽·龙泽苑西区·3室·房间C",
@@ -21760,7 +21754,7 @@
       "priceText": "1331 元/月",
       "image": "https://hwxypic.5i5j.com/images/20260503/adb6387d9da744a99b0a956f6e617a59.jpg",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -22525,8 +22519,8 @@
       "tags": [
         "交通便利"
       ],
-      "fetchedAt": "2026-12-27T22:27:38.581792+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "整租回龙观首开国风美唐二期3室1厅",
@@ -22684,8 +22678,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "整租回龙观龙腾苑六区3室2厅",
@@ -22927,7 +22921,7 @@
       "priceText": "5800 元/月",
       "image": "https://3dvr-cdn.5i5j.com/zhongqu_outputfiles/12897e702618a3e65b5e694f2e8432af_10715694/wateracturalSurvey/location_05_1796968382719.jpg?time=1796968453",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -22957,7 +22951,7 @@
       "priceText": "6300 元/月",
       "image": "https://3dvr-cdn.5i5j.com/phone_outputfiles/phone_0d7ac6a657eea6ef78bc93c61b593017_10719064/wateracturalSurvey/1797045165548.jpg?time=1797045565",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -22972,7 +22966,7 @@
       "priceText": "1500 元/月",
       "image": "https://hwxypic.5i5j.com/images/20260729/039065a58a2b438a9d18a127ec0df687.jpg",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -22988,7 +22982,7 @@
       "image": "https://hwxypic.5i5j.com/images/20250414/5fc50debf63c450b8ab45f722af8897c.jpg",
       "tags": [],
       "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
-      "stale": false
+      "stale": true
     },
     {
       "title": "整租·霍营·泰华龙旗广场住宅小区·3室",
@@ -23077,8 +23071,8 @@
       "priceText": "5800 元/月",
       "image": "https://3dvr-cdn.5i5j.com/phone_outputfiles/phone_8c31412b0b1ff87fc653f9d824f30cc2_10714842/wateracturalSurvey/1796954622358.jpg?time=1796956352",
       "tags": [],
-      "fetchedAt": "2026-12-27T22:27:38.582181+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "龙泽地铁新龙城 138三居两卫 落地窗视野好 月付",
@@ -23232,8 +23226,8 @@
       "priceText": "4200",
       "image": "https://cdnsfb.soufunimg.com/viewimage/jpg/jjyapp-ios/all/2026-11-03/22282753-7385-496c-8b78-c188d0d8f923/510x510.jpg?t=1",
       "tags": [],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "龙锦苑二区 精装修 3室1厅1卫",
@@ -23271,8 +23265,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "0押月付 回龙观整租 出租 南北通透 不临街不把边",
@@ -23826,8 +23820,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "领秀慧谷A区(三区) 家电齐全 3室1厅1卫 南北通透采光好",
@@ -23903,8 +23897,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "尚城 家电齐全 2室1厅2卫 精装修",
@@ -24129,8 +24123,8 @@
       "priceText": "5700 元/月",
       "image": "https://3dvr-cdn.5i5j.com/phone_outputfiles/phone_c11b63a840fd14809c4170f9fa7375ab_10707137/wateracturalSurvey/1796779447994.jpg?time=1796779645",
       "tags": [],
-      "fetchedAt": "2026-12-27T22:27:38.582181+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "整租·龙泽·龙腾苑三区·3室",
@@ -24144,8 +24138,8 @@
       "priceText": "6300 元/月",
       "image": "https://3dvr-cdn.5i5j.com/phone_outputfiles/phone_34ba09a4c33e3e7eddaf89bd6a30d6bb_10662678/wateracturalSurvey/1795747547110.jpg?time=1795747777",
       "tags": [],
-      "fetchedAt": "2026-12-27T22:27:38.582181+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "整租·回龙观·龙腾苑四区·2室",
@@ -24159,8 +24153,8 @@
       "priceText": "6000 元/月",
       "image": "https://3dvr-cdn.5i5j.com/phone_outputfiles/phone_81d06b13f496ae24b7a5a5a1cb01bd32_10721596/wateracturalSurvey/1797067799422.jpg?time=1797067948",
       "tags": [],
-      "fetchedAt": "2026-12-27T22:27:38.582181+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "整租·龙泽·龙泽苑东区·2室",
@@ -24219,8 +24213,8 @@
       "priceText": "1700 元/月",
       "image": "https://hwxypic.5i5j.com/images/20261119/ed0ae8c100444f8b8c6dfcab9350c86c.jpeg",
       "tags": [],
-      "fetchedAt": "2026-12-27T22:27:38.582181+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "合租·龙泽·龙华园东区·3室·房间B",
@@ -24234,7 +24228,7 @@
       "priceText": "1574 元/月",
       "image": "https://hwxypic.5i5j.com/images/20260903/4bf326b630f442058c3c7904516dbd4e.jpg",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -24249,8 +24243,8 @@
       "priceText": "4300 元/月",
       "image": "https://hwxypic.5i5j.com/images/20251129/355577311fbd4a3cb97a3229727005fc.jpg",
       "tags": [],
-      "fetchedAt": "2026-12-19T05:27:04.581884+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "整租·回龙观·万龙社区·2室",
@@ -24264,7 +24258,7 @@
       "priceText": "4200 元/月",
       "image": "https://hwxypic.5i5j.com/images/20260826/8352a3aa662742d1a9ddd6f5dac5c23b.jpg",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -24305,12 +24299,12 @@
       "location": "回龙观 - 龙跃苑四区 - 3室",
       "estate": "龙跃苑四区",
       "rentType": "合租",
-      "price": 1739.0,
-      "priceText": "1739 元/月",
-      "image": "https://hwxypic.5i5j.com/images/20250709/5132f1c0e1454489bc2a79eb86e4501d.jpg",
+      "price": 1701.0,
+      "priceText": "1701 元/月",
+      "image": "https://hwxypic.5i5j.com/images/20261225/1cbf7e7bffef4962a8f3acbb187c08ed.jpg",
       "tags": [],
-      "fetchedAt": "2026-12-19T05:27:04.581884+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "合租·回龙观·龙跃苑二区·3室·房间B",
@@ -24320,12 +24314,12 @@
       "location": "回龙观 - 龙跃苑二区 - 3室",
       "estate": "龙跃苑二区",
       "rentType": "合租",
-      "price": 1373.0,
-      "priceText": "1373 元/月",
+      "price": 1305.0,
+      "priceText": "1305 元/月",
       "image": "https://hwxypic.5i5j.com/images/20260926/4e297ac08bcb45b2a589381e15dc3a3e.jpg",
       "tags": [],
-      "fetchedAt": "2026-12-19T05:27:04.581884+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "龙泽 回龙观 整租新龙城四期3室1厅 豪华装修 配套齐全",
@@ -24442,8 +24436,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "0押月付 公积金支付 回龙观地铁口 龙腾四南北两居 龙泽",
@@ -24481,8 +24475,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-28T06:55:50.640848+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "龙锦苑东一区,三居一卫6000,整租分租都可以",
@@ -24599,8 +24593,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "朱辛庄双地铁 万橡华府大四居 全屋精装修 带双车位",
@@ -24817,8 +24811,8 @@
       "priceText": "2116 元/月",
       "image": "https://hwxypic.5i5j.com/images/20261218/f08ef7b17e644de1844fe9f48541777b.jpg",
       "tags": [],
-      "fetchedAt": "2026-12-27T22:27:38.582181+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "整租·回龙观·首开智慧社·1房间",
@@ -24892,8 +24886,8 @@
       "priceText": "5500 元/月",
       "image": "https://3dvr-cdn.5i5j.com/phone_outputfiles/phone_7fb1cb208ccab2ecdf8a3b97b4da0b21_10641051/wateracturalSurvey/1795231085657.jpg?time=1795231363",
       "tags": [],
-      "fetchedAt": "2026-12-23T14:00:24.368204+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "回龙观 云趣园一区 2居室 近8号线育知路地铁 近积水潭医院",
@@ -24985,8 +24979,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "尚城复式三居两卫 有燃气5米5层高 生命科学园地铁 西二旗",
@@ -25004,8 +24998,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "尚城花园 挑高55米 生命科学园地铁 合生汇 西二旗",
@@ -25023,8 +25017,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "实拍!回龙观整租龙跃苑一区小区中间位置4层超大3居安静便宜",
@@ -25179,8 +25173,8 @@
       "tags": [
         "交通便利"
       ],
-      "fetchedAt": "2026-12-26T22:01:44.025325+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "整租回龙观龙锦苑二区2室1厅",
@@ -25474,8 +25468,8 @@
       "priceText": "5500 元/月",
       "image": "https://3dvr-cdn.5i5j.com/phone_outputfiles/phone_922e9c6df970bc38f3e6b4c9c5a0136d_10699307/wateracturalSurvey/1796529227090.jpg?time=1796529449",
       "tags": [],
-      "fetchedAt": "2026-12-27T22:27:38.582181+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "整租·回龙观·龙博苑三区·1室",
@@ -25933,7 +25927,7 @@
       "priceText": "6800 元/月",
       "image": "https://3dvr-cdn.5i5j.com/phone_outputfiles/phone_d30e6812d16ec6d28bc7f369e2189b26_10497605/wateracturalSurvey/1791971723817.jpg?time=1791972419",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -26223,8 +26217,8 @@
       "priceText": "3350 元/月",
       "image": "https://hwxypic.5i5j.com/images/20251122/3b046879ee1f46ee8876d92634282015.jpg",
       "tags": [],
-      "fetchedAt": "2026-12-26T13:26:08.725897+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "合租·龙泽·新龙城四期·3室·房间C",
@@ -26238,7 +26232,7 @@
       "priceText": "2150 元/月",
       "image": "https://hwxypic.5i5j.com/images/20251121/6ef432fc3d1648cab0369f09373bafdf.jpg",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -26268,7 +26262,7 @@
       "priceText": "1600 元/月",
       "image": "https://hwxypic.5i5j.com/images/20260912/3dce50f382dd480d8409d2e7469b0efc.jpg",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -26590,7 +26584,7 @@
       "priceText": "3950 元/月",
       "image": "https://hwxypic.5i5j.com/images/20240721/ca175b7031eb47b5bf06cfbbef986326.jpg",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -26605,8 +26599,8 @@
       "priceText": "4500 元/月",
       "image": "https://3dvr-cdn.5i5j.com/phone_outputfiles/phone_e12af6446143c90f2b2f9b491f1241b1_10744453/wateracturalSurvey/1797735321785.jpg?time=1797735536",
       "tags": [],
-      "fetchedAt": "2026-12-27T22:27:38.582181+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "整租·回龙观·新龙城一期三期·2室",
@@ -26620,8 +26614,8 @@
       "priceText": "6500 元/月",
       "image": "https://3dvr-cdn.5i5j.com/phone_outputfiles/phone_02764d20642c5aae2a948a4c232ce1bd_10745566/wateracturalSurvey/1797745443792.jpg?time=1797745610",
       "tags": [],
-      "fetchedAt": "2026-12-27T22:27:38.582181+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "合租·龙泽·新龙城四期·4室·房间B",
@@ -26669,8 +26663,8 @@
         "采光好",
         "交通便利"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "龙泽地铁新龙城 138三居两卫 落地窗视野好 月付",
@@ -26783,8 +26777,8 @@
       "tags": [
         "交通便利"
       ],
-      "fetchedAt": "2026-12-28T06:55:50.640848+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "回龙观东大街 矩阵小区 两居四千 集中供暖",
@@ -26933,8 +26927,8 @@
       "priceText": "4400 元/月",
       "image": "https://3dvr-cdn.5i5j.com/phone_outputfiles/phone_c42c6a346b9bedb22aaf1586ea0d765b_10305421/wateracturalSurvey/1787730012341.jpg?time=1787730572",
       "tags": [],
-      "fetchedAt": "2026-12-27T22:27:38.582181+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "整租·龙泽·龙泽苑西区·2室",
@@ -26963,8 +26957,8 @@
       "priceText": "6200 元/月",
       "image": "https://3dvr-cdn.5i5j.com/phone_outputfiles/phone_0b40323e1c89e2238a964e4e9c0e8078_10742463/wateracturalSurvey/1797663723953.jpg?time=1797664102",
       "tags": [],
-      "fetchedAt": "2026-12-27T22:27:38.582181+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "整租·回龙观·风雅园三区·3室",
@@ -27169,7 +27163,7 @@
       "priceText": "5900 元/月",
       "image": "https://3dvr-cdn.5i5j.com/phone_outputfiles/phone_abbc7f28cefa6e7e86b80751b0489af2_10722597/wateracturalSurvey/1797130437656.jpg?time=1797130884",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -27355,7 +27349,7 @@
       "priceText": "5700 元/月",
       "image": "https://3dvr-cdn.5i5j.com/zhongqu_outputfiles/3caf9f5293a73d38b441469a0cec6a88_10692210/wateracturalSurvey/location_04_1796374548869.jpg?x-image-process=image/watermark,image_aHVhd2VpLXZyL2NvbW1vbi94eV93YXRlcl9tYXJrZXIucG5n,g_center",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -27370,7 +27364,7 @@
       "priceText": "2350 元/月",
       "image": "https://hwxypic.5i5j.com/images/20250413/1a7bc7c823ea4f56803c2c0964901cc2.jpg",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -27385,7 +27379,7 @@
       "priceText": "1600 元/月",
       "image": "https://hwxypic.5i5j.com/images/20260713/42b2b746f5454b9ea7e7cf1290ed4bdd.jpg",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -27459,8 +27453,8 @@
       "tags": [
         "交通便利"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "免押月付 回龙观整租 出租 南北通透 次顶层采光好视野好",
@@ -27531,7 +27525,7 @@
       "priceText": "1750 元/月",
       "image": "https://hwxypic.5i5j.com/images/20260622/9ef5addb4db043729e42621fec902e79.jpg",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -27546,7 +27540,7 @@
       "priceText": "4560 元/月",
       "image": "https://3dvr-cdn.5i5j.com/outputfiles/df95da677a2bc6ed071024088d41eba5_107295/wateracturalSurvey/floorPlan.jpg?time=1725094473",
       "tags": [],
-      "fetchedAt": "2026-12-29T20:08:39.022338+00:00",
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
       "stale": false
     },
     {
@@ -27561,8 +27555,8 @@
       "priceText": "5300 元/月",
       "image": "https://3dvr-cdn.5i5j.com/zhongqu_outputfiles/61664a666b5297d74552d60407b4baed_336373/wateracturalSurvey/floorPlan.jpg?time=1758764478",
       "tags": [],
-      "fetchedAt": "2026-12-27T22:27:38.582181+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "整租·回龙观·东亚上北·1房间",
@@ -27576,8 +27570,8 @@
       "priceText": "3650 元/月",
       "image": "https://hwxypic.5i5j.com/images/20231207/8722284c1b554ca1908911553bdacf39.jpg",
       "tags": [],
-      "fetchedAt": "2026-12-27T22:27:38.582181+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "合租·回龙观·万润家园·4室·房间A",
@@ -27591,8 +27585,8 @@
       "priceText": "2100 元/月",
       "image": "https://hwxypic.5i5j.com/images/20261115/7d47349dc4a043c89fac057c2b659ecd.jpeg",
       "tags": [],
-      "fetchedAt": "2026-12-27T22:27:38.582181+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "整租·回龙观·龙跃苑二区·2室",
@@ -27606,8 +27600,8 @@
       "priceText": "5200 元/月",
       "image": "https://3dvr-cdn.5i5j.com/phone_outputfiles/phone_cc63ad5b0480205c2ef7dda25db21bd0_10768991/wateracturalSurvey/1798350144949.jpg?time=1798350282",
       "tags": [],
-      "fetchedAt": "2026-12-27T22:27:38.582181+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "整租·龙泽·新龙城二期·2室",
@@ -27621,8 +27615,8 @@
       "priceText": "6200 元/月",
       "image": "https://3dvr-cdn.5i5j.com/phone_outputfiles/phone_83abc18d83c24ab4078fbb2973d3f156_10755409/wateracturalSurvey/1798009385709.jpg?time=1798009918",
       "tags": [],
-      "fetchedAt": "2026-12-27T22:27:38.582181+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "整租·回龙观·新龙城一期三期·3室",
@@ -27636,8 +27630,8 @@
       "priceText": "4500 元/月",
       "image": "https://3dvr-cdn.5i5j.com/phone_outputfiles/phone_6f1e7855b18ba5e080d51e519423f4b2_10755746/wateracturalSurvey/1798012115728.jpg?time=1798012466",
       "tags": [],
-      "fetchedAt": "2026-12-27T22:27:38.582181+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "整租·回龙观·琥珀天地·1房间",
@@ -27651,8 +27645,8 @@
       "priceText": "3600 元/月",
       "image": "https://res.5i5j.com/pc/common/images/houseList404.jpg",
       "tags": [],
-      "fetchedAt": "2026-12-27T22:27:38.582181+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     },
     {
       "title": "整租|回龙观龙跃苑低层三居 南北通透 免押月付 随时可看",
@@ -27746,8 +27740,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "新龙城二期超大面积两居,近地铁13号线回龙观站",
@@ -27917,8 +27911,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "龙跃苑东二区超大面积正规两居精装修近地铁18号线8号线",
@@ -27936,8 +27930,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "0押金月付 平西府地铁 花园洋房大三居 落地窗 电梯房",
@@ -28031,8 +28025,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "回龙观 云趣园一区 2居室 近8号线育知路地铁 近积水潭医院",
@@ -28088,8 +28082,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-28T22:41:32.390838+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "813霍营站 南北通透 带衣帽间 三局两卫 龙跃苑东二区",
@@ -28107,8 +28101,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "公园悦府 双卧朝南两居室 8号线平西府 小站公园 集中供暖",
@@ -28164,8 +28158,8 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
     },
     {
       "title": "回龙观东大街 矩阵小区 两居四千 集中供暖",
@@ -28297,8 +28291,415 @@
         "首次出租",
         "南北通透"
       ],
-      "fetchedAt": "2026-12-29T07:23:11.991948+00:00",
-      "stale": true
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
+    },
+    {
+      "title": "公园悦府 双卧朝南两居室 8号线平西府 小站公园 集中供暖",
+      "url": "https://zu.fang.com/bj/chuzu/3_513468534_1.htm",
+      "platform": "房天下",
+      "facts": "整租 | 2室1厅 | 86㎡ | 朝南",
+      "location": "昌平 -回龙观- 公园悦府",
+      "estate": "公园悦府",
+      "rentType": "整租",
+      "price": 5500.0,
+      "priceText": "5500",
+      "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2026_12/29/M11/21/948fa71a-80e3-4338-93cf-5e8033e23614/510x510.jpg?t=1",
+      "tags": [
+        "可注册办公",
+        "首次出租",
+        "南北通透"
+      ],
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
+    },
+    {
+      "title": "回龙观 8号线地铁 平西府站 公园悦府 精装修 包物业取暖",
+      "url": "https://zu.fang.com/bj/chuzu/3_513468533_1.htm",
+      "platform": "房天下",
+      "facts": "整租 | 2室1厅 | 82㎡ | 朝南",
+      "location": "昌平 -回龙观- 公园悦府",
+      "estate": "公园悦府",
+      "rentType": "整租",
+      "price": 6000.0,
+      "priceText": "6000",
+      "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2026_12/29/M11/22/5c67449a-d819-4799-b395-26584178d13a/510x510.jpg?t=1",
+      "tags": [
+        "可注册办公",
+        "首次出租",
+        "南北通透"
+      ],
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
+    },
+    {
+      "title": "整租|13号线和8号线霍营站 美唐一期两居 有车位 包取暖",
+      "url": "https://zu.fang.com/bj/chuzu/3_513470903_1.htm",
+      "platform": "房天下",
+      "facts": "整租 | 2室1厅 | 92㎡ | 朝南北",
+      "location": "昌平 -回龙观- 首开国风美唐",
+      "estate": "首开国风美唐",
+      "rentType": "整租",
+      "price": 7700.0,
+      "priceText": "7700",
+      "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2026_6/28/M15/27/a9e04718-aa4e-4cc1-81bf-d0c92e757fdb/510x510.jpg?t=1",
+      "tags": [
+        "可注册办公",
+        "首次出租",
+        "南北通透"
+      ],
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
+    },
+    {
+      "title": "免押月付 回龙观整租 出租 南北通透 次顶层采光好视野好",
+      "url": "https://zu.fang.com/bj/chuzu/3_513471118_1.htm",
+      "platform": "房天下",
+      "facts": "整租 | 3室1厅 | 125㎡ | 朝南",
+      "location": "昌平 -回龙观- 龙跃苑四区",
+      "estate": "龙跃苑四区",
+      "rentType": "整租",
+      "price": 6500.0,
+      "priceText": "6500",
+      "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2026_6/28/M15/28/8b562bf6-54c1-4836-98f3-b7b7d310df6e/510x510.jpg?t=1",
+      "tags": [
+        "可注册办公",
+        "首次出租",
+        "南北通透"
+      ],
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
+    },
+    {
+      "title": "回龙观东大街 矩阵小区 两居四千 集中供暖",
+      "url": "https://zu.fang.com/bj/chuzu/3_513469145_1.htm",
+      "platform": "房天下",
+      "facts": "整租 | 2室1厅 | 63㎡ | 朝南北",
+      "location": "昌平 -回龙观- 天龙苑",
+      "estate": "天龙苑",
+      "rentType": "整租",
+      "price": 4200.0,
+      "priceText": "4200",
+      "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2026_10/23/M14/3/cdee67ce-db61-4b0f-aac5-9a8211bdc90b/510x510.jpg?t=1",
+      "tags": [
+        "可注册办公",
+        "首次出租",
+        "南北通透"
+      ],
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
+    },
+    {
+      "title": "整租回龙观公园悦府一区3室1厅",
+      "url": "https://zu.fang.com/bj/chuzu/3_513468589_1.htm",
+      "platform": "房天下",
+      "facts": "整租 | 3室1厅 | 114㎡ | 朝南北",
+      "location": "昌平 -回龙观- 公园悦府",
+      "estate": "公园悦府",
+      "rentType": "整租",
+      "price": 8500.0,
+      "priceText": "8500",
+      "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2026_12/30/M11/1/c4da525c-4c5b-4f0d-a395-78254ec0f4ec/510x510.jpg?t=1",
+      "tags": [
+        "可注册办公",
+        "首次出租",
+        "南北通透"
+      ],
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
+    },
+    {
+      "title": "0押月付 回龙观整租 出租 南北通透 不临街不把边",
+      "url": "https://zu.fang.com/bj/chuzu/3_513471197_1.htm",
+      "platform": "房天下",
+      "facts": "整租 | 3室1厅 | 120㎡ | 朝南",
+      "location": "昌平 -回龙观- 龙跃苑四区",
+      "estate": "龙跃苑四区",
+      "rentType": "整租",
+      "price": 6200.0,
+      "priceText": "6200",
+      "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2026_6/28/M15/28/39ce7489-70bf-4dbd-8d2e-bfadc86a5187/510x510.jpg?t=1",
+      "tags": [
+        "可注册办公",
+        "首次出租",
+        "南北通透"
+      ],
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
+    },
+    {
+      "title": "龙泽地铁新龙城 138三居两卫 落地窗视野好 月付",
+      "url": "https://zu.fang.com/bj/chuzu/3_513468935_1.htm",
+      "platform": "房天下",
+      "facts": "整租 | 3室2厅 | 139㎡ | 朝南北",
+      "location": "昌平 -回龙观- 新龙城",
+      "estate": "新龙城",
+      "rentType": "整租",
+      "price": 7800.0,
+      "priceText": "7800",
+      "image": "https://cdnsfb.soufunimg.com/viewimage/sfb/houseverfiy/2026_10/23/M14/3/7f8c3619-b45d-4695-b936-07f471d45cf1/510x510.jpg?t=1",
+      "tags": [
+        "可注册办公",
+        "首次出租",
+        "南北通透"
+      ],
+      "fetchedAt": "2026-12-30T06:48:34.083999+00:00",
+      "stale": false
+    },
+    {
+      "title": "整租·回龙观·首开智慧社·1房间",
+      "url": "https://bj.5i5j.com/zufang/505307675.html",
+      "platform": "我爱我家",
+      "facts": "1 房间  · 51.11㎡  ·  西  ·  低楼层/18层  ·  精装",
+      "location": "回龙观 - 首开智慧社",
+      "estate": "首开智慧社",
+      "rentType": "整租",
+      "price": 4100.0,
+      "priceText": "4100 元/月",
+      "image": "https://3dvr-cdn.5i5j.com/zhongqu_outputfiles/ee1b911ad16a7a95b7ed9a48f85c321a_354499/wateracturalSurvey/floorPlan.jpg?time=1761633204",
+      "tags": [],
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
+    },
+    {
+      "title": "整租·回龙观·新龙城一期三期·1室",
+      "url": "https://bj.5i5j.com/zufang/505292402.html",
+      "platform": "我爱我家",
+      "facts": "1  室  0  厅  ·  46.64㎡  ·  北  ·  低楼层/20层  ·  精装",
+      "location": "回龙观 - 新龙城一期三期",
+      "estate": "新龙城一期三期",
+      "rentType": "整租",
+      "price": 3800.0,
+      "priceText": "3800 元/月",
+      "image": "https://3dvr-cdn.5i5j.com/phone_outputfiles/phone_bef2c85181a99a65e00e44fd16efc006_10743387/wateracturalSurvey/1797673240355.jpg?time=1797673417",
+      "tags": [],
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
+    },
+    {
+      "title": "整租·龙泽·龙泽苑西区·2室",
+      "url": "https://bj.5i5j.com/zufang/505310446.html",
+      "platform": "我爱我家",
+      "facts": "2  室  2  厅  ·  90㎡  ·  南  ·  中楼层/5层  ·  精装",
+      "location": "龙泽 - 龙泽苑西区",
+      "estate": "龙泽苑西区",
+      "rentType": "整租",
+      "price": 5600.0,
+      "priceText": "5600 元/月",
+      "image": "https://3dvr-cdn.5i5j.com/phone_outputfiles/phone_d54bbbbede32e280cdc7ca999f66bae2_10767982/wateracturalSurvey/1798339791038.jpg?time=1798340142",
+      "tags": [],
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
+    },
+    {
+      "title": "整租·回龙观·龙博苑三区·1室",
+      "url": "https://bj.5i5j.com/zufang/90424706.html",
+      "platform": "我爱我家",
+      "facts": "1  室  1  厅  ·  58.91㎡  ·  南  ·  中楼层/6层  ·  精装",
+      "location": "回龙观 - 龙博苑三区",
+      "estate": "龙博苑三区",
+      "rentType": "整租",
+      "price": 4400.0,
+      "priceText": "4400 元/月",
+      "image": "https://3dvr-cdn.5i5j.com/zhongqu_outputfiles/45ee16bdd91e754232b174d1721951b3_64061/wateracturalSurvey/1764997076379.jpg?x-image-process=image/watermark,image_aHVhd2VpLXZyL2NvbW1vbi94eV93YXRlcl9tYXJrZXIucG5n,g_center",
+      "tags": [],
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
+    },
+    {
+      "title": "整租·回龙观·龙跃苑三区·3室",
+      "url": "https://bj.5i5j.com/zufang/90425497.html",
+      "platform": "我爱我家",
+      "facts": "3  室  1  厅  ·  119.38㎡  ·  南北  ·  高楼层/6层  ·  精装",
+      "location": "回龙观 - 龙跃苑三区",
+      "estate": "龙跃苑三区",
+      "rentType": "整租",
+      "price": 5600.0,
+      "priceText": "5600 元/月",
+      "image": "https://hwxypic.5i5j.com/images/20261126/5156c19ffa4d4a1d9267133e49c10601.jpg",
+      "tags": [],
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
+    },
+    {
+      "title": "整租·回龙观·万龙社区·2室",
+      "url": "https://bj.5i5j.com/zufang/90426338.html",
+      "platform": "我爱我家",
+      "facts": "2  室  1  厅  ·  71.03㎡  ·  南北  ·  低楼层/6层  ·  豪装",
+      "location": "回龙观 - 万龙社区",
+      "estate": "万龙社区",
+      "rentType": "整租",
+      "price": 4100.0,
+      "priceText": "4100 元/月",
+      "image": "https://3dvr-cdn.5i5j.com/zhongqu_outputfiles/b179612a4f4da209df8d82de9bc5f487_66051/wateracturalSurvey/1766564329843.jpg?x-image-process=image/watermark,image_aHVhd2VpLXZyL2NvbW1vbi94eV93YXRlcl9tYXJrZXIucG5n,g_center",
+      "tags": [],
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
+    },
+    {
+      "title": "整租·龙泽·新龙城四期·1室",
+      "url": "https://bj.5i5j.com/zufang/90363945.html",
+      "platform": "我爱我家",
+      "facts": "1  室  1  厅  ·  56.68㎡  ·  北  ·  低楼层/20层  ·  精装",
+      "location": "龙泽 - 新龙城四期",
+      "estate": "新龙城四期",
+      "rentType": "整租",
+      "price": 4400.0,
+      "priceText": "4400 元/月",
+      "image": "https://hwxypic.5i5j.com/images/20250924/2780f9a540304265939778434a004b1f.jpg",
+      "tags": [],
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
+    },
+    {
+      "title": "整租·回龙观·龙博苑二区·2室",
+      "url": "https://bj.5i5j.com/zufang/90418473.html",
+      "platform": "我爱我家",
+      "facts": "2  室  1  厅  ·  78.87㎡  ·  南北  ·  中楼层/6层  ·  精装",
+      "location": "回龙观 - 龙博苑二区",
+      "estate": "龙博苑二区",
+      "rentType": "整租",
+      "price": 4800.0,
+      "priceText": "4800 元/月",
+      "image": "https://hwxypic.5i5j.com/images/20251014/821b09b9193a443a9db30eef85e9a192.jpg",
+      "tags": [],
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
+    },
+    {
+      "title": "合租·龙泽·龙华园西区·5室·房间E",
+      "url": "https://bj.5i5j.com/zufang/90413066.html",
+      "platform": "我爱我家",
+      "facts": "5  室  1  厅  ·  19.7㎡  ·  北  ·  高楼层/6层  ·  精装",
+      "location": "龙泽 - 龙华园西区 - 5室",
+      "estate": "龙华园西区",
+      "rentType": "合租",
+      "price": 1780.0,
+      "priceText": "1780 元/月",
+      "image": "https://hwxypic.5i5j.com/images/20250820/611c46406a3149339f1f2d4af6d34106.jpg",
+      "tags": [],
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
+    },
+    {
+      "title": "整租·回龙观·龙跃苑四区·2室",
+      "url": "https://bj.5i5j.com/zufang/90233009.html",
+      "platform": "我爱我家",
+      "facts": "2  室  1  厅  ·  99.57㎡  ·  南北  ·  高楼层/6层  ·  简装",
+      "location": "回龙观 - 龙跃苑四区",
+      "estate": "龙跃苑四区",
+      "rentType": "整租",
+      "price": 5000.0,
+      "priceText": "5000 元/月",
+      "image": "https://hwxypic.5i5j.com/images/20261227/b07a7c27f9dc4cb8ab7b7f626bcbab2a.jpg",
+      "tags": [],
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
+    },
+    {
+      "title": "整租·回龙观·新龙城一期三期·2室",
+      "url": "https://bj.5i5j.com/zufang/90218497.html",
+      "platform": "我爱我家",
+      "facts": "2  室  1  厅  ·  103.77㎡  ·  南北  ·  低楼层/20层  ·  精装",
+      "location": "回龙观 - 新龙城一期三期",
+      "estate": "新龙城一期三期",
+      "rentType": "整租",
+      "price": 5500.0,
+      "priceText": "5500 元/月",
+      "image": "https://hwxypic.5i5j.com/images/20260112/6dc867cfa38c4f1aa774a8289fa7dead.jpg",
+      "tags": [],
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
+    },
+    {
+      "title": "合租·龙泽·新龙城四期·3室·房间A",
+      "url": "https://bj.5i5j.com/zufang/90387981.html",
+      "platform": "我爱我家",
+      "facts": "3  室  1  厅  ·  30㎡  ·  南  ·  中楼层/20层  ·  精装",
+      "location": "龙泽 - 新龙城四期 - 3室",
+      "estate": "新龙城四期",
+      "rentType": "合租",
+      "price": 3400.0,
+      "priceText": "3400 元/月",
+      "image": "https://hwxypic.5i5j.com/images/20241203/0c0bb8dd00584172996bf9d4236640ef.jpg",
+      "tags": [],
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
+    },
+    {
+      "title": "整租·回龙观·首开智慧社·2室",
+      "url": "https://bj.5i5j.com/zufang/90270850.html",
+      "platform": "我爱我家",
+      "facts": "2  室  1  厅  ·  86.35㎡  ·  东南  ·  低楼层/17层  ·  精装",
+      "location": "回龙观 - 首开智慧社",
+      "estate": "首开智慧社",
+      "rentType": "整租",
+      "price": 5800.0,
+      "priceText": "5800 元/月",
+      "image": "https://hwxypic.5i5j.com/images/20260604/d72fb16c4e7d40d99cf271125d24c26c.jpg",
+      "tags": [],
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
+    },
+    {
+      "title": "合租·回龙观·龙腾苑四区·3室·房间C",
+      "url": "https://bj.5i5j.com/zufang/90404943.html",
+      "platform": "我爱我家",
+      "facts": "3  室  1  厅  ·  10.7㎡  ·  北  ·  中楼层/5层  ·  精装",
+      "location": "回龙观 - 龙腾苑四区 - 3室",
+      "estate": "龙腾苑四区",
+      "rentType": "合租",
+      "price": 1941.0,
+      "priceText": "1941 元/月",
+      "image": "https://3dvr-cdn.5i5j.com/zhongqu_outputfiles/881e932e5f7930c9147f18ed3ddf101a_42669/wateracturalSurvey/1748159563478.jpg?x-image-process=image/watermark,image_aHVhd2VpLXZyL2NvbW1vbi94eV93YXRlcl9tYXJrZXIucG5n,g_center",
+      "tags": [],
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
+    },
+    {
+      "title": "合租·龙泽·龙泽苑西区·3室·房间A",
+      "url": "https://bj.5i5j.com/zufang/90376808.html",
+      "platform": "我爱我家",
+      "facts": "3  室  1  厅  ·  18.3㎡  ·  南  ·  高楼层/6层  ·  精装",
+      "location": "龙泽 - 龙泽苑西区 - 3室",
+      "estate": "龙泽苑西区",
+      "rentType": "合租",
+      "price": 2500.0,
+      "priceText": "2500 元/月",
+      "image": "https://3dvr-cdn.5i5j.com/outputfiles/44926cf7da5476b92e650fd53952eb85_8410/wateracturalSurvey/1720511634536.jpg?x-image-process=image/watermark,image_aHVhd2VpLXZyL2NvbW1vbi94eV93YXRlcl9tYXJrZXIucG5n,g_center",
+      "tags": [],
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
+    },
+    {
+      "title": "合租·回龙观·龙跃苑三区·5室·房间E",
+      "url": "https://bj.5i5j.com/zufang/90374065.html",
+      "platform": "我爱我家",
+      "facts": "5  室  1  厅  ·  11㎡  ·  北  ·  高楼层/5层  ·  精装",
+      "location": "回龙观 - 龙跃苑三区 - 5室",
+      "estate": "龙跃苑三区",
+      "rentType": "合租",
+      "price": 1432.0,
+      "priceText": "1432 元/月",
+      "image": "https://3dvr-cdn.5i5j.com/outputfiles/d43835454e9ce1490913df6cf250f13d_6211/wateracturalSurvey/1719120343804.jpg?x-image-process=image/watermark,image_aHVhd2VpLXZyL2NvbW1vbi94eV93YXRlcl9tYXJrZXIucG5n,g_center",
+      "tags": [],
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
+    },
+    {
+      "title": "整租·龙泽·龙腾苑六区·2室",
+      "url": "https://bj.5i5j.com/zufang/90052591.html",
+      "platform": "我爱我家",
+      "facts": "2  室  1  厅  ·  100.87㎡  ·  南北  ·  高楼层/6层  ·  精装",
+      "location": "龙泽 - 龙腾苑六区",
+      "estate": "龙腾苑六区",
+      "rentType": "整租",
+      "price": 5200.0,
+      "priceText": "5200 元/月",
+      "image": "https://3dvr-cdn.5i5j.com/zhongqu_outputfiles/6bc2733c6b2306d9e33a945bb6c51e8d_66844/wateracturalSurvey/1767344595260.jpg?x-image-process=image/watermark,image_aHVhd2VpLXZyL2NvbW1vbi94eV93YXRlcl9tYXJrZXIucG5n,g_center",
+      "tags": [],
+      "fetchedAt": "2026-12-30T06:48:34.084322+00:00",
+      "stale": false
     }
   ]
 }
